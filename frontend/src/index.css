@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-900 text-slate-100;
+  }
+}
+
+.light-glow {
+  box-shadow: 0 0 20px rgba(253, 224, 71, 0.8), 0 0 40px rgba(253, 224, 71, 0.4);
+}
+
+.light-dim {
+  box-shadow: 0 0 10px rgba(253, 224, 71, 0.4);
+}
